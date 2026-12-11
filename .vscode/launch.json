@@ -15,7 +15,9 @@
       "type": "mule-xml-debugger",
       "request": "launch",
       "name": "Debug Mule Application",
-      "mule.project": "${workspaceFolder}",
+      "mule.projects": [
+        "${workspaceFolder}"
+      ],
       "mule.runtime.args": "${config:mule.runtime.defaultArguments}"
     }
   ]

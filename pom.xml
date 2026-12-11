@@ -1,15 +1,17 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
     <modelVersion>4.0.0</modelVersion>
-    <groupId>com.mycompany</groupId>
+    <groupId>1c8715f9-2344-43a4-9e2f-feeb1eb9b5e4</groupId>
     <artifactId>employee-api</artifactId>
-    <version>1.0.0-SNAPSHOT</version>
+    <version>1.0.0</version>
     <packaging>mule-application</packaging>
-    <name>EmployeeAPI</name>
+    <name>employee-api</name>
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
-        <mule.maven.plugin.version>4.0.0</mule.maven.plugin.version>
+        <employee-api.version>1.0.2</employee-api.version>
+        <app.runtime>4.13.2</app.runtime>
+        <mule.maven.plugin.version>4.10.3</mule.maven.plugin.version>
     </properties>
     <build>
         <plugins>
@@ -27,7 +29,7 @@
             </plugin>
         </plugins>
     </build>
-    <repositories>
+     <repositories>
         <repository>
             <id>anypoint-exchange-v3</id>
             <name>Anypoint Exchange</name>
@@ -54,22 +56,15 @@
     </pluginRepositories>
     <dependencies>
         <dependency>
-            <groupId>8acc86e4-8aef-4c57-b39a-5e91ac98e276</groupId>
-            <artifactId>testcodebuilder</artifactId>
-            <version>1.0.0</version>
-            <classifier>raml</classifier>
-            <type>zip</type>
-        </dependency>
-        <dependency>
             <groupId>org.mule.modules</groupId>
             <artifactId>mule-apikit-module</artifactId>
-            <version>1.11.7</version>
+            <version>1.11.11</version>
             <classifier>mule-plugin</classifier>
         </dependency>
         <dependency>
             <groupId>org.mule.connectors</groupId>
             <artifactId>mule-http-connector</artifactId>
-            <version>1.10.5</version>
+            <version>1.11.1</version>
             <classifier>mule-plugin</classifier>
         </dependency>
     </dependencies>
